@@ -1,12 +1,10 @@
-This is a data explorer using data from [https://github.com/tomquisel ](https://github.com/tomquisel ) It is in development. The goal of this project is to allow users to view the incoming data though multiple lenses over time to aid our overall understanding.  It is not designed to replace CDC[CDC](https://www.cdc.gov/) or epidemiology expertise in the field on prevention or spread, but rather to supplement it with a focus on social aspects of the spread.
-
-Known issues:
-State filters do not work
+This was started to give the general public access to some of the information that we are all discussing as we work to mitigate the COVID 19 pandemic. It also gives users the ability to view relationships between COVID-19 and social factors such as income inequality residential social isolation. Hopefully, these insights will help us better understand our communities and how it affects the COVID-19 pandemic--with the goal of bettering our communities.This data viewer uses data from Tom Quisel's COVID-19 database and provides a variety of ways to look at the day data. The goal is to allow better understanding of county level data. In particular, it allows users to look at a variety of factor and on and across different dates. It should not replace advice and expertise of the CDC and other state and governmental agencies as the tools and methods used are somewhat rudimentary. Demographic data comes from the 2010 U.S. Census and was extracted through the National Historical GIS toolkit. Some of the Census data also comes from the U.S. Census 5 year survey such as insurance information, but that data is not all-encompassing so some counties will be missing these datapoints. The Google mobility data for mobility is taken from this project and the time-series was extracted with tool from a group of data scientists who helped gather and shape it including these projects: COVID19_mobility and the data science campus project. I also want to thank John Hendy for allowing me you use his data extract. The code and data for this project is available at this github repo. For more information on Google's data go to their reports from the dropdown menu. Google's data currently tracks to 3-29 and the map uses the last available date after that point.
+For questions or comments send mail to balefireinfo@gmail.com
 
 
 Future goals:
-State filter
-Survival Rate
-Change Deltas over time
+Code Clean up
+Better Checks for null values
+Improve Scatter Plots including coloring variables in D3
 
 
